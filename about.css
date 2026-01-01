@@ -1,0 +1,74 @@
+nav {
+    width: 100%;
+    padding: 25px 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(10px);
+    color: black;
+}
+
+.nav {
+    display: flex;
+    color: black;
+    gap: 300px;
+}
+
+.nav a {
+    font-size: 18px;
+    font-weight: 500;
+    color: black;
+    transition: color 0.3s ease;
+}
+
+.nav a:hover {
+    color: #BA5D2C;
+    transition: color 0.3s ease;
+    translate: 0px -5px;
+    transition: all -2s;
+}
+
+.basket {
+    background: transparent;
+    border: none;
+    fill: #000000;
+    color: black;
+    cursor: pointer;
+}
+
+.basket svg {
+    width: 28px;
+    height: 28px;
+    transition: transform 0.3s ease;
+}
+
+.basket:hover svg {
+    transform: scale(1.1);
+}
+.about-section {
+    padding: 80px 80px;
+    color: #060808;
+    background-color: #e7f1f9;
+}
+.about-section h1 {
+    font-size: 36px;
+    font-weight: 600;
+    margin-left: 40%;
+}
+.about-section p {
+    font-size: 18px;
+    font-weight: 400;
+    margin-top: 20px;
+    line-height: 1.6;
+    margin-left: 20%;
+}
+.S1{
+    margin-left: 20px;
+    margin-top: 40px;
+}
+span {
+    color: #BA5D2C;
+    width: 10px;
+}   

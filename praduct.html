@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="praduct.css" />
+    <link rel="icon" type="image/png" href="photo_2025-08-11_09-59-05.jpg" />
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  </head>
+  <body>
+    <dialog class="addModal">
+      <form class="addForm">
+        <label for="productImage">Product Image</label>
+        <input
+          type="url"
+          placeholder="Product Image"
+          name="productImage"
+          class="productImage" />
+        <label for="productName">Product Name</label>
+        <input
+          type="text"
+          placeholder="Product Name"
+          name="productName"
+          class="productName" />
+        <label for="productPrice">Product Price</label>
+        <input
+          type="text"
+          placeholder="Product Price"
+          name="productPrice"
+          class="productPrice" />
+        <label for="productDescription">Product Description</label>
+        <textarea
+          name="description"
+          name="editDescription"
+          placeholder="Enter Description"
+          required></textarea>
+        <label for="productcompany">Product Company</label>
+        <select name="company" id="editCompany">
+          <option value="">All</option>
+          <option value="Real Madrid">Real Madrid</option>
+          <option value="">Select Category</option>
+          <option value="Ikea">Ikea</option>
+          <option value="Marcos">Marcos</option>
+          <option value="Caressa">Caressa</option>
+          <option value="Liddy">Liddy</option>
+        </select>
+        <button type="submit" class="addSave">Save</button>
+        <button type="button" class="addClose">Close</button>
+      </form>
+    </dialog>
+
+    <dialog class="editModal">
+      <form class="editForm">
+        <input type="hidden" name="editId" id="productId" class="productId" />
+        <label for="productImage">Product Image </label>
+        <input
+          type="text"
+          placeholder="Product Image"
+          name="productImage"
+          id="productImage"
+          class="productImage" />
+        <label for="productName">Product Name</label>
+        <input
+          type="text"
+          placeholder="Product Name"
+          name="productName"
+          id="productName"
+          class="productName" />
+        <label for="productPrice">Product Price</label>
+        <input
+          type="text"
+          placeholder="Product Price"
+          name="productPrice"
+          id="productPrice"
+          class="productPrice" />
+        <label for="productDescription">Product Description"></label>
+        <textarea
+          name="description"
+          id="editDescription"
+          placeholder="Enter Description"
+          required></textarea>
+        <label for="productcompany">Product Company</label>
+        <select name="company" id="editCompany">
+          <option value="">All</option>
+          <option value="Real Madrid">Real Madrid</option>
+          <option value="">Select Category</option>
+          <option value="Ikea">Ikea</option>
+          <option value="Marcos">Marcos</option>
+          <option value="Caressa">Caressa</option>
+          <option value="Liddy">Liddy</option>
+        </select>
+        <button type="submit" class="editSave">Save</button>
+        <button type="button" class="editClose">Close</button>
+      </form>
+    </dialog>
+
+    <nav>
+      <div class="nav">
+        <a href="home.html">Home</a>
+        <a href="praduct.html">Products</a>
+        <a href="about.html">About</a>
+      </div>
+      <h3 class="logo">comfy</h3>
+      <button class="basket">
+        <a href="korzin.html">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.5"
+              stroke="currentColor"
+              d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg
+        ></a>
+      </button>
+    </nav>
+
+    <div class="topdiv">
+      <h2>Home / <span class="topspan">Products</span></h2>
+    </div>
+    <div class="topfunctiondiv">
+      <div class="searchdiv">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6">
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+        </svg>
+
+        <input type="search" class="search" placeholder="Search products..." />
+      </div>
+      <button class="add">Add For Cart</button>
+    </div>
+    <section class="container">
+      <div class="functiondiv">
+        <div class="izmenit">
+          <h3>Company</h3>
+          <select class="filtercompany">
+            <option value="">All</option>
+            <option value="Ikea">Ikea</option>
+            <option value="Marcos">Marcos</option>
+            <option value="Caressa">Caressa</option>
+            <option value="Liddy">Liddy</option>
+          </select>
+          <h3>Price</h3>
+          <input
+            type="range"
+            value="0"
+            min="0"
+            max="100"
+            class="price-range"
+            step="1" />
+          <h4>Value:$<span class="value-range"></span></h4>
+        </div>
+        <div class="Kart"></div>
+      </div>
+    </section>
+
+    <script src="praductJs/praduct.js" type="module"></script>
+  </body>
+</html>

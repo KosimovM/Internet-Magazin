@@ -1,0 +1,186 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+  font-family: 'Montserrat', sans-serif;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  position: absolute;
+  width: 100%;
+  z-index: 2;
+  background-color: transparent;
+  color: white;
+}
+
+.menu {
+  font-size: 24px;
+  font-weight: bold;
+  text-transform: lowercase;
+}
+
+.nav a {
+  margin-right: 220px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+nav a:hover {
+  color: #ff6347;
+  transition: color 0.3s ease;
+}
+
+.korzin {
+  background: url('/path/to/cart-icon.png') no-repeat center;
+  background-size: contain;
+  width: 32px;
+  height: 32px;
+  border: none;
+  cursor: pointer;
+  position: relative;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.background-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  filter: blur(3px) brightness(0.5);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  color: white;
+  text-align: left;
+  padding: 200px 80px;
+}
+
+.hero-content h2 {
+  font-size: 60px;
+  font-style: italic;
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-content h3 {
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 30px;
+}
+
+.btn-primary {
+  padding: 12px 28px;
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: white;
+  color: black;
+}
+
+
+.card {
+  padding: 80px 60px;
+  background-color: #f9f9f9;
+}
+
+
+.card h2 {
+  font-size: 50px;
+  margin-bottom: 40px;
+  color: #333;
+  font-weight: 600;
+  margin-left: 40%;
+}
+
+.card-container {
+  display: flex;
+  gap: 100px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+  margin-left: 300px;
+}
+
+.card1 {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  margin-right: 20px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  width: 250px;
+}
+
+.card1:hover {
+  transform: translateY(-5px);
+}
+
+.image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin: 15px 0 5px;
+}
+
+.price {
+  font-size: 16px;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.allproduct {
+  padding: 12px 30px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: 500;
+  font-size: 25px;
+  cursor: pointer;
+  margin-left: 42%;
+  transition: background 0.3s ease;
+}
+
+.allproduct:hover {
+  background-color: #333;
+}
+.span{
+  color: #ff6347;
+}
+.image{
+  width: 200px;
+  height: 200px;
+}
+.Card{
+  display: flex;
+  justify-content: center;
+}

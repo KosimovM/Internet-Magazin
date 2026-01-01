@@ -1,0 +1,271 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+nav {
+  width: 100%;
+  padding: 25px 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 19999999999;
+  backdrop-filter: blur(10px);
+  color: black;
+}
+
+.logo {
+  font-size: 36px;
+  font-weight: 600;
+}
+
+.nav {
+  display: flex;
+  color: black;
+  gap: 40px;
+}
+
+.nav a {
+  font-size: 18px;
+  font-weight: 500;
+  color: black;
+  transition: color 0.3s ease;
+}
+
+.nav a:hover {
+  color: #ba5d2c;
+  transition: color 0.3s ease;
+  translate: 0px -5px;
+  transition: all -2s;
+}
+
+.basket {
+  background: transparent;
+  border: none;
+  fill: #000000;
+  color: black;
+  cursor: pointer;
+}
+
+.basket svg {
+  width: 28px;
+  height: 28px;
+  transition: transform 0.3s ease;
+}
+
+.basket:hover svg {
+  transform: scale(1.1);
+}
+
+.topdiv {
+  padding: 80px 80px;
+  color: #235275;
+  background-color: #e7f1f9;
+}
+
+svg {
+  width: 25px;
+  height: 25px;
+}
+
+
+.searchdiv {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.search {
+  outline: none;
+  border: none;
+  font-size: 17px;
+  width: 400px;
+}
+
+.add {
+  padding: 12px 20px;
+  border-radius: 10px;
+  width: fit-content;
+  border: none;
+  background: linear-gradient(to right, #0000ff, #8a2be2);
+  color: white;
+  font-weight: 600;
+  font-size: 17px;
+}
+
+.add:hover {
+  background: linear-gradient(to right, #8a2be2, #0000ff);
+  color: white;
+  translate: 0px -5px;
+  transition: all 0.3s;
+}
+.line{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.izmenit {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  width: 260px;
+  font-family: Arial, sans-serif;
+}
+
+.izmenit h3 {
+  font-size: 16px;
+  margin: 12px 0 6px;
+  color: #333;
+}
+
+.izmenit select,
+.izmenit input[type="range"] {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+.izmenit select:hover,
+.izmenit input[type="range"]:hover {
+  border-color: #888;
+}
+
+.izmenit h4 {
+  font-size: 14px;
+  color: #555;
+}
+
+.image {
+  width: 200px;
+  height: 200px;
+}
+.Kart {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.Kart:hover {
+  transition: all 0.3s ease;
+}
+
+.topfunctiondiv{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+}
+.functiondiv{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+
+.addModal, .editModal {
+  border: none;
+  border-radius: 12px;
+  padding: 20px;
+  width: 420px;
+  max-width: 95%;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.addModal::backdrop, .editModal::backdrop {
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.addForm, .editForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.addForm label, .editForm label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.addForm input,
+.editForm input,
+.addForm textarea,
+.editForm textarea,
+.addForm select,
+.editForm select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s;
+  resize: none;
+}
+
+.addForm input:focus,
+.editForm input:focus,
+.addForm textarea:focus,
+.editForm textarea:focus,
+.addForm select:focus,
+.editForm select:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 5px rgba(74, 144, 226, 0.4);
+}
+
+.addForm textarea,
+.editForm textarea {
+  min-height: 80px;
+}
+
+.addForm button,
+.editForm button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.addSave, .editSave {
+  background: #4a90e2;
+  color: #fff;
+}
+
+.addSave:hover, .editSave:hover {
+  background: #357abd;
+}
+
+.addClose, .editClose {
+  background: #e0e0e0;
+  color: #333;
+}
+
+.addClose:hover, .editClose:hover {
+  background: #c0c0c0;
+}

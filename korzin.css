@@ -1,0 +1,246 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    padding-bottom: 30px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+nav {
+    width: 100%;
+    padding: 25px 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 9999999999;
+    backdrop-filter: blur(10px);
+    color: black;
+}
+
+.logo {
+    font-size: 36px;
+    font-weight: 600;
+    font-family: 'Charm', cursive;
+}
+
+.nav-links {
+    display: flex;
+    color: black;
+    gap: 40px;
+}
+
+.nav-links a {
+    font-size: 18px;
+    font-weight: 500;
+    color: black;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #BA5D2C;
+    text-shadow: 0 0 5px #BA5D2C;
+}
+
+.basket {
+    background: transparent;
+    border: none;
+    fill: #000000;
+    color: black;
+    position: relative;
+    cursor: pointer;
+}
+
+.basket svg {
+    width: 35px;
+    height: 35px;
+    transition: filter 0.3s ease;
+}
+
+.basket:hover svg {
+    filter: drop-shadow(0 0 5px #BA5D2C);
+}
+
+.cartlength {
+    color: white;
+    position: absolute;
+    z-index: 987654;
+    border-radius: 50%;
+    top: 30px;
+    left: 1170px;
+    width: 20px;
+    text-align: center;
+    line-height: 20px;
+    font-size: 13px;
+    margin-bottom: 10px;
+    background-color: red;
+}
+
+.toppart {
+    padding: 80px 80px;
+    color: #235275;
+    background-color: #e7f1f9;
+    margin-bottom: 50px;
+}
+
+svg {
+    width: 25px;
+    height: 25px;
+}
+
+.card-container {
+    padding: 20px 20px;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 20px;
+    border: 2px solid #BA5D2C;
+    box-shadow: 0 4px 15px rgba(186, 93, 44, 0.3);
+    width: fit-content;
+    margin: auto;
+}
+
+.card {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    align-items: center;
+    max-width: 60%;
+    min-width: 60%;
+    margin: auto;
+    padding: 20px 20px;
+    max-height: 450px;
+    border-radius: 20px;
+    background-color: #fff;
+    transition: box-shadow 0.3s ease;
+}
+
+.image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.title {
+    font-size: 24px;
+    font-weight: 600;
+    color: #222;
+    margin-top: 15px;
+}
+
+.company {
+    font-size: 30px;
+    font-weight: 600;
+    font-family: 'Charm', cursive;
+    color: gray;
+}
+
+.price {
+    font-size: 22px;
+    font-weight: 700;
+    color: #BA5D2C;
+    margin-top: 8px;
+}
+
+.description {
+    font-size: 16px;
+    font-weight: 400;
+    color: #666;
+    margin-top: 8px;
+    max-width: 300px;
+    overflow: hidden;
+    max-height: 160px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.countdiv {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding-top: 10px;
+}
+
+.minus,
+.plus {
+    padding: 7px;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 19px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+    transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.minus:hover,
+.plus:hover {
+    color: white;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.minus:hover, .minus:active {
+    background-color: #d9534f;
+}
+
+.plus:hover, .plus:active {
+    background-color: #5cb85c;
+}
+
+.delet {
+    background-color: #d9534f;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 0 3px 8px rgba(217, 83, 79, 0.5);
+    transition: box-shadow 0.3s ease;
+}
+
+.delet:hover {
+    box-shadow: 0 6px 15px rgba(217, 83, 79, 0.8);
+}
+
+.total {
+    font-family: 'Charm', cursive;
+    font-size: 20px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.checkout {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    background-color: #BA5D2C;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: auto;
+    width: 350px;
+    box-shadow: 0 5px 15px rgba(186, 93, 44, 0.6);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.checkout:hover {
+    background-color: #a14a1a;
+    box-shadow: 0 8px 25px rgba(161, 74, 26, 0.9);
+}
